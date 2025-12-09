@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Project 1 — Scenic Turtle Scene</title>
+    <link rel="stylesheet" href="styles.css">
+    <style> .project-screenshot{max-width:480px;width:100%;height:auto;border-radius:8px;border:1px solid #e6e6e6;margin-top:12px}</style>
+  </head>
+  <body>
+    <main class="surface" style="padding:18px; margin:18px 0;">
+      <a class="project-link" href="index.html">← Back to About Me</a>
+      <h1>Project 1 — Scenic Turtle Scene</h1>
+      <p class="lead">A Python/Turtle program that draws a scenic background with grass, two trees, a house and a sun. The sun is randomly placed left or right each run.</p>
+
+      <h2>Sample Code</h2>
+      <pre><code># Donny Tran, 10.8.25, this program draws a scenic background with grass, two trees, and a sun. 
+# The sun has either a 50/50 chance to be on the left or right side of the scenic background.
+
+from turtle import *
+
+# makes turtle move faster
+speed(0)
+# set background color
+bgcolor("skyblue")
+# variable that gets location of the turtle 
+location = print(pos())
+
+#moves turtle to 0,0
+penup()
+goto(-50,-100)
+pendown()
+</code></pre>
+
+      <h2>Final Scene</h2>
+      <img src="projects/project1/project1.png" alt="Project 1 final scene" class="project-screenshot">
+
+    </main>
+  </body>
+</html>

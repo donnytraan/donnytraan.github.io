@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<!-- The attribute lang="en" in an HTML document tells browsers and
+ screen readers that the content is in English, which helps with
+ pronunciation, translation, and language-specific formatting.-->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Resume / About Me page for Donny Tran - CS110 project" />
+    <title>Donny Tran — About Me</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header>
+      <div class="header-inner">
+        <figure class="profile">
+          <img src="images/profile.png" alt="Photo of Donny Tran" width="150" height="150">
+          <figcaption class="sr-only">Profile photo of Donny Tran</figcaption>
+        </figure>
+
+        <div class="intro">
+          <h1>Donny Tran</h1>
+          <p class="tagline">Aspiring Barista</p>
+
+          <p class="contact">
+            <a href="mailto:donny@example.com" title="Email Donny">donny@example.com</a> •
+            <a href="tel:+11234567890" title="Call Donny">+1 (123) 456-7890</a>
+          </p>
+
+          <p class="social">
+            <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer" title="GitHub profile">GitHub</a> |
+            <a href="https://www.linkedin.com/in/your-profile" target="_blank" rel="noopener noreferrer" title="LinkedIn profile">LinkedIn</a>
+          </p>
+        </div>
+      </div>
+
+      <hr>
+      <p class="lead">Welcome—this is a semantic, accessible resume page built for CS110.</p>
+    </header>
+
+    <main>
+      <section id="about">
+        <h2>About Me</h2>
+        <p>Is it really performative if it's a routine?</p>
+      </section>
+
+      <section id="education" aria-labelledby="education-heading">
+        <h2 id="education-heading">Education</h2>
+        <p><strong>Harvard</strong> — Women's Studies and Feminist Literature (Expected 2026)</p>
+        <p>Relevant coursework: Feminist Literature 101, Making Matcha 101, Data Science.</p>
+      </section>
+
+      <section id="skills">
+        <h2>Skills</h2>
+
+        <div class="skill-group">
+          <h3>Technical Skills</h3>
+          <ul>
+            <li>Benching 315</li>
+            <li>4 minute mile</li>
+            <li>9.7 second 100M time</li>
+            <li>Sewing</li>
+          </ul>
+        </div>
+
+        <div class="skill-group">
+          <h3>Soft Skills</h3>
+          <ul>
+            <li>Matcha Making</li>
+            <li>Collaboration & teamwork</li>
+            <li>Communication</li>
+            <li>Time management</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="projects">
+        <h2>Projects</h2>
+        <ol>
+          <li><strong><a class="project-link" href="project1.html" title="Open Project 1">Project 1 — Scenic Turtle Scene</a></strong> — A Python/Turtle program that draws a house, trees, sun, and grass.</li>
+          <li><strong><a class="project-link" href="project2.html" title="Open Project 2">Project 2 — Classic Scene</a></strong> — A modular Turtle graphics scene with mailbox, house, and figures.</li>
+          <li><strong><a class="project-link" href="project3.html" title="Open Project 3">Project 3 — Day / Night Scene</a></strong> — A Turtle program with a 50/50 day-or-night cycle that changes colors and elements.</li>
+        </ol>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 Donny Tran. All rights reserved.</p>
+    </footer>
+  </body>
+</html>

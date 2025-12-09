@@ -1,0 +1,213 @@
+/* Donny */
+/* please make sure you change the name of this file to styles.css */
+
+/* Global Styles */
+:root {
+    --bg: #eaf6ea; /* soft matcha-green page background */
+    --surface: #ffffff;
+    --muted: #4b5563;
+    --text: #102027;
+    --primary: #1a73e8;
+    --accent: #0f172a;
+    --shadow: rgba(16,24,40,0.06);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: var(--text);
+    background-color: var(--bg);
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 28px;
+    position: relative;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Background Image with low-opacity and subtle blur so it doesn't
+   interfere with readability. Content sections use opaque surfaces. */
+body:before {
+    content: "";
+    position: fixed;
+    inset: 0 0 0 0;
+    /* Tiled matcha-cup SVG (inline) with stronger greens */
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 80'>%3Crect x='8' y='30' width='48' height='26' rx='6' fill='%23cfeed0' stroke='%2396d18a' stroke-width='2'/%3E%3Cellipse cx='32' cy='30' rx='24' ry='8' fill='%231f6b2b'/%3E%3Crect x='56' y='36' width='10' height='16' rx='4' fill='none' stroke='%2396d18a' stroke-width='2'/%3E%3C/svg%3E");
+    background-repeat: repeat;
+    background-size: 120px 120px;
+    background-position: 0 0;
+    filter: blur(1px) brightness(0.95) saturate(1.15);
+    opacity: 0.16;
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* Larger decorative matcha cup for emphasis */
+body:after {
+    content: "";
+    position: fixed;
+    right: 8%;
+    bottom: 6%;
+    width: 220px;
+    height: 220px;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'>%3Crect x='10' y='46' width='70' height='36' rx='10' fill='%23dff6dd' stroke='%2396d18a' stroke-width='3'/%3E%3Cellipse cx='45' cy='46' rx='34' ry='12' fill='%231f6b2b'/%3E%3Crect x='82' y='56' width='16' height='26' rx='6' fill='none' stroke='%2396d18a' stroke-width='3'/%3E%3C/svg%3E");
+    background-size: contain;
+    background-repeat: no-repeat;
+    opacity: 0.12;
+    filter: blur(1px) saturate(1.1);
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* Ensure content sits above the background */
+main, header, footer {
+    position: relative;
+}
+
+/* Page rhythm */
+section {
+    margin-bottom: 18px;
+}
+
+/* Surface styling for readability */
+.surface {
+    background: var(--surface);
+    box-shadow: 0 6px 18px var(--shadow);
+    border-radius: 10px;
+}
+
+/* Header and layout styles for resume page */
+header {
+    background: rgba(255,255,255,0.85);
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+.header-inner {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+.profile img {
+    border-radius: 50%;
+    display: block;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border: 4px solid #eaeaea;
+}
+.intro h1 {
+    font-size: 1.8rem;
+    margin-bottom: 6px;
+}
+.tagline {
+    color: #555;
+    margin-bottom: 8px;
+}
+.contact a,
+.social a {
+    color: var(--primary);
+    text-decoration: none;
+}
+.contact a:hover,
+.social a:hover {
+    text-decoration: underline;
+}
+
+main section {
+    margin-top: 18px;
+    background: var(--surface);
+    padding: 18px;
+    border-radius: 10px;
+    box-shadow: 0 6px 18px var(--shadow);
+}
+.skill-group {
+    margin-top: 10px;
+}
+ul {
+    margin-top: 8px;
+    padding-left: 1.25rem;
+    list-style: disc;
+}
+ul li { margin-bottom: 6px; }
+ol {
+    margin-top: 8px;
+    padding-left: 1.25rem;
+}
+
+footer {
+    text-align: center;
+    margin-top: 20px;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.lead {
+    color: var(--muted);
+    margin-top: 12px;
+}
+
+h1,h2,h3 {
+    color: var(--accent);
+    line-height: 1.2;
+}
+
+h1 { font-size: 2rem; }
+h2 { font-size: 1.25rem; margin-bottom: 8px; }
+h3 { font-size: 1.05rem; margin-bottom: 6px; }
+
+a { color: var(--primary); }
+a:focus { outline: 3px solid rgba(26,115,232,0.18); outline-offset: 2px; }
+
+p { margin-bottom: 10px; color: #3b4852; }
+
+.header-inner { gap: 18px; }
+
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* Project link styling: make project titles pop like the main page */
+.project-link {
+    display: inline-block;
+    background: linear-gradient(135deg,var(--primary),#0b61d6);
+    color: #fff;
+    padding: 6px 10px;
+    border-radius: 8px;
+    text-decoration: none;
+    box-shadow: 0 6px 18px rgba(26,115,232,0.12);
+    transition: transform .12s ease, box-shadow .12s ease;
+    font-weight: 600;
+}
+.project-link:hover { transform: translateY(-3px); box-shadow: 0 10px 26px rgba(26,115,232,0.16); }
+.project-link:focus { outline: 3px solid rgba(26,115,232,0.22); outline-offset: 3px; }
+
+#projects li { margin-bottom: 10px; }
+
+@media (max-width: 600px) {
+    .header-inner {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .profile img {
+        width: 120px;
+        height: 120px;
+    }
+    body {
+        padding: 12px;
+    }
+}
